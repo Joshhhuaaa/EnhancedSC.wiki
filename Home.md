@@ -1,0 +1,1 @@
+This wiki provides information about the Enhanced patch for Splinter Cell and details related to its engine, serving as a resource for those interested in contributing to future improvements.
