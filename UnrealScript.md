@@ -4,7 +4,7 @@ To begin compiling UnrealScript for Splinter Cell, you'll need the following:
 - A copy of Splinter Cell installed.
 - Download and extract the UnrealScript source code into your Splinter Cell directory. You can download the Enhanced SC or the reconstructed v1.3 UnrealScript below:
   - [Enhanced SC UnrealScript](https://github.com/Joshhhuaaa/EnhancedSC/archive/refs/heads/main.zip)
-  - [Splinter Cell v1.3 UnrealScript Reconstructed](https://github.com/user-attachments/files/20026154/SC-v1.3-UnrealScript-Reconstructed.zip)
+  - [Splinter Cell v1.3 UnrealScript Reconstructed](https://github.com/user-attachments/files/20030179/SC-v1.3-UnrealScript-Reconstructed.zip)
 - A decent text editor. [Visual Studio Code](https://code.visualstudio.com/) is recommended, along with the [UnrealScript extension](https://marketplace.visualstudio.com/items?itemName=EliotVU.uc).
 
 > [!TIP]
@@ -51,7 +51,6 @@ To compile the UnrealScript, simply run either `Compile.cmd` or `CompileAll.cmd`
 
 At the moment, Enhanced SC uses the default v1.3 versions of the following packages:
 - `Core.u`
-- `Engine.u`
 - `EchelonEffect.u`
 - `EchelonGameObject.u`
 - `Editor.u`
