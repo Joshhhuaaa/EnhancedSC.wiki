@@ -52,9 +52,7 @@ To compile the UnrealScript, simply run either `Compile.cmd` or `CompileAll.cmd`
 At the moment, Enhanced SC uses the default v1.3 versions of the following packages:
 - `Core.u`
 - `EchelonEffect.u`
-- `EchelonGameObject.u`
 - `Editor.u`
-- `UWindow.u`
 - `UDebugMenu.u`
 
 There's no harm in recompiling these, but it's not necessary unless you're modifying them.
