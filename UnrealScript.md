@@ -38,6 +38,8 @@ To begin compiling UnrealScript for Splinter Cell, you'll need the following:
 └── CompileAll.cmd
 ```
 
+Each package folder holds its source in a `Classes` folder, for example `Engine\Classes\Actor.uc`.
+
 ## About the UnrealScript Source
 All versions of Splinter Cell running the latest patch have had their UnrealScript source files stripped out by Ubisoft. To reconstruct the code, the Russian v1.1 version was used as a starting point, as it was the latest known version that still included the full source. From there, code from versions 1.2 and 1.3 was manually added to match the final release.
 
@@ -52,7 +54,13 @@ To compile the UnrealScript, simply run either `Compile.cmd` or `CompileAll.cmd`
 At the moment, Enhanced SC uses the default v1.3 versions of the following packages:
 - `Core.u`
 - `EchelonEffect.u`
-- `Editor.u`
 - `UDebugMenu.u`
 
 There's no harm in recompiling these, but it's not necessary unless you're modifying them.
+
+> [!WARNING]
+> Native classes have a matching C++ layout in the game, so adding a variable to one can shift memory and cause issues.
+> - New variables must be added only after all of the original ones have been declared.
+> - Do **not** add variables to a native class that is inherited by another native class, since the child's variables would be shifted out of place.
+>
+> Adding functions is fine, since they don't take up instance memory.
